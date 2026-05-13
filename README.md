@@ -11,7 +11,7 @@ The notebook writes all generated artefacts to `outputs/`, with subfolders for f
 
 The analysis uses the cleaned public tri-state well-integrity dataset released as supplementary data to:
 
-Lackey, G., Rajaram, H., Bolander, J., Sherwood, O. A., Ryan, J. N., Shih, C. Y., Bromhal, G. S., & Dilmore, R. M. (2021). Public data from three US states provide new insights into well integrity. *Proceedings of the National Academy of Sciences of the United States of America*, 118(14), e2013894118.
+Lackey, G., Rajaram, H., Bolander, J., Sherwood, O. A., Ryan, J. N., Shih, C. Y., Bromhal, G. S., & Dilmore, R. M. (2021). Public data from three US states provide new insights into well integrity. *Proceedings of the National Academy of Sciences*, 118(14), e2013894118.
 
 Expected input filename:
 
